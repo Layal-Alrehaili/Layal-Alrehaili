@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Layal Alrehaili 
 
-<!--
-**Layal-Alrehaili/Layal-Alrehaili** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an AI undergraduate student interested in Data Science, Machine Learning, NLP, and Applied AI.
+B.Sc. in Artificial Intelligence – Taibah University, Saudi Arabia.
+I build practical AI solutions through hackathons, academic projects, and hands-on experimentation, focusing on turning real problems into clear, usable systems.
 
-Here are some ideas to get you started:
+##  Technical Skills
+- Programming Languages: Python, Java, C++ ,SQL 
+- ML & Data: Pandas, NumPy, scikit-learn
+- Tools: Power BI
+- Design: Figma, Flutter
+- Languages: Arabic, English
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Connect with me
+- LinkedIn: 
+- Emali: layalalrehaili0@gmail.com
+- GitHub: https://github.com/Layal-Alrehaili
+
+  ##  Currently seeking an internship opportunity
