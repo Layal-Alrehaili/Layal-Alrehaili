@@ -1,6 +1,7 @@
 # Hi, I'm Layal Alrehaili 
 
 I'm an AI undergraduate student interested in Data Science, Machine Learning, NLP, and Applied AI.
+
 B.Sc. in Artificial Intelligence – Taibah University, Saudi Arabia.
 I build practical AI solutions through hackathons, academic projects, and hands-on experimentation, focusing on turning real problems into clear, usable systems.
 
