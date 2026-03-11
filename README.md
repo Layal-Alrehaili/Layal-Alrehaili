@@ -13,8 +13,8 @@ I build practical AI solutions through hackathons, academic projects, and hands-
 - Languages: Arabic, English
 
 ##  Connect with me
-- LinkedIn: 
+- LinkedIn: https://www.linkedin.com/in/layal-alrehaili-81042735b/
 - Emali: layalalrehaili0@gmail.com
 - GitHub: https://github.com/Layal-Alrehaili
 
-  ##  Currently seeking an internship opportunity
+  ##  Currently seeking a summer internship opportunity
